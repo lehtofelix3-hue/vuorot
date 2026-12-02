@@ -138,7 +138,7 @@ app.post('/send', async (req, res) => {
         title,
         description: message,
         color: 0x5865F2,
-        footer: { text: `Lähettäjä: ${user.username}` }
+        footer: { text: `code by GELiX, power by github` }
       }]
     })
   });
